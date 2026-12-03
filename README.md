@@ -6,6 +6,8 @@
 
 [**Open the paper (PDF) →**](ame-lu.pdf)
 
+Tavis Rudd · December 2026
+
 An absolutely maximally entangled state, or AME state, is maximally mixed on
 every subset containing at most half its parties. Such states are perfect
 tensors: any balanced cut identifies one half with the other by a unitary.
@@ -44,6 +46,13 @@ Each `h_i` is traceless Hermitian with spectral spread at most `π`;
 `||·||_F` is the unnormalized Frobenius norm. Before exact-branch selection,
 every local factor rounds to a Clifford within normalized Hilbert–Schmidt
 distance `8ε(U)`.
+
+For the encoder obtained by choosing one Choi party as the reference, a
+product unitary on the outputs can be rounded using only its average
+leakage `ℓ` on the maximally mixed code input. If
+`2ℓ < R(2m,q)²`, the worst-case encoded-input operator-norm error to an
+exact transversal Clifford, up to phase, is at most `π sqrt(2ℓ)` for
+`m≥3` and `π sqrt(6ℓ)` for `m=2`.
 
 The radius is a two-parameter statement. The support count implies
 `n≤2(q²−1)`, excluding unbounded fixed-`q` families. On Reed–Solomon families
@@ -170,7 +179,9 @@ The results have manuscript proofs, with standard inputs cited at their use.
 The theorem proofs do not depend on a computation or certificate. The
 companion recognition implementation has exhaustive small-field regression
 tests and independent reference oracles. Selected support, axis, holonomy, character, Choi and second-moment
-algebraic cores have partial Lean formalizations. The principal rigidity,
+algebraic cores have partial Lean formalizations. The encoded
+operator-norm estimate also has a conditional Lean proof given a scalar
+compressed Gram matrix. The principal rigidity,
 verification, low-party algebra and spectral-chart theorems are not
 end-to-end formalized. Appendix D states the precise boundary; the paper does
 not supply a self-contained replay contract for those partial developments.
