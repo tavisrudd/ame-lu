@@ -1,5 +1,5 @@
 {
-  "content_sha256": "82937be97ff8ac452d9089f607f6e05ad225f27a929d184f53ba1572bc41c9ee",
+  "content_sha256": "7bcf4201af408282a682b20a21222c69db34c8ab8a3c1ba6c0d6fa04b2565b1b",
   "excluded_path_count": 9,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -44,17 +44,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "159030f8b75caf2a6efdabb6957f99eca290bb33867d589721788d6a95f8a907",
+      "sha256": "9ca23abd79b19c6807712bfc4e49a3405cba7361d62cdcaa48ee07c5f3aedd03",
       "source_blob": null
     },
     {
-      "bytes": 11680,
+      "bytes": 11669,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "2d59cda0ab1b5e4067fe32f42769745a27873f5c6df4368d147baebcfa4065d9",
-      "source_blob": "4d6f8beab2a09505eca2b9c6f8bf4372f76095cd"
+      "sha256": "94cb607ed679879cb2d497b5923f5c157dd5237005db5dd8f672bc0959378a7d",
+      "source_blob": "d9177e05d0a1730700fd334edd3c09e59b28c463"
     },
     {
       "bytes": 1092,
@@ -66,13 +66,13 @@
       "source_blob": "c969145703e1e24dd92635ea5b4f3adefa62c139"
     },
     {
-      "bytes": 362830,
+      "bytes": 362804,
       "mode": "100644",
       "path": "ame-lu.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "eb9e891f7449d8777129f52f634ec438944f1363b7a56edb17bdcdc98e4348e9",
-      "source_blob": "23a08d141be5e4d38b1c266585586ef1adc9548d"
+      "sha256": "53ae2075b9ed1f683725e181574769ee48eaa0463fea7fbb23072a7c9c66f0cd",
+      "source_blob": "a71510f7aa103d3aa7538a1ada4d822eaecb6ce5"
     },
     {
       "bytes": 2650,
@@ -111,13 +111,13 @@
       "source_blob": "3637b53948bdc5d64aea65f24efe076b95c9e9d3"
     },
     {
-      "bytes": 5469,
+      "bytes": 5458,
       "mode": "100644",
       "path": "main.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "659ef7187419b96338d527b7f41f778d87f044e89582968df79b45cdee17ebb8",
-      "source_blob": "2fef2b178fd5acf62b9c3365c6dd8bd18c5aaa1c"
+      "sha256": "7f7011e37471a369e9095bcb74d901a96321a7ce4a2daa8a34c7a3d0bbd35fd6",
+      "source_blob": "a31dc079736bacb4fcde255f20ee1a2f21d7c3c5"
     },
     {
       "bytes": 31933,
@@ -134,8 +134,8 @@
       "path": "release/RELEASE-MANIFEST.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "eb41d354d73bc7954cb868acb177e11ae185ac4435a9788facf82ecd5ad425ac",
-      "source_blob": "a8eaea53ae0a989161c66e4378df332b46c50ab4"
+      "sha256": "840f114e78a3cf15f331f53a8f2bf2907944e8f7f6da43109d019165fbcf4c76",
+      "source_blob": "7a0a8e00f919fa6d2fd26a3d6ad111a376c9075c"
     },
     {
       "bytes": 9029,
@@ -210,13 +210,13 @@
       "source_blob": "b701afc2b9ea3fa070f969a950d823509e1d32af"
     },
     {
-      "bytes": 38508,
+      "bytes": 38499,
       "mode": "100644",
       "path": "sections/05-quantitative-rounding.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "807a0c4a8663bfdeb2d32a0aa21f1c3d24df3a28d0aed7f91ce317789c389e31",
-      "source_blob": "b34c5722c3729171e19e79ff4741eb5ac98d358a"
+      "sha256": "f7440f98d778202a5f96c4f01355884931610b989638d6bbc0cfebf3096f2ae0",
+      "source_blob": "1c8da4026498852b63ec0d3c3b81bedca7019524"
     },
     {
       "bytes": 2682,
