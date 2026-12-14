@@ -39,6 +39,10 @@ PAPER_FILES = (
     "software/prime-recognition/example.json",
     "software/prime-recognition/bundle.py",
     "software/prime-recognition/SHA256SUMS.json",
+    "visual_proof/build.py",
+    "visual_proof/guide.tex",
+    "visual_proof/guide.pdf",
+    *(f"visual_proof/pages/page-{page}.png" for page in range(1, 8)),
 )
 
 def digest(path: Path) -> tuple[int, str]:
@@ -122,8 +126,8 @@ def create_manifest() -> dict[str, object]:
     formal = [record(REPO_ROOT / path, path) for path in formal_paths()]
     return {
         "schema": "ame-lu-release-manifest-v1",
-        "release": "ame-lu-2026-08-03",
-        "date": "2026-08-03",
+        "release": "ame-lu-2026-12-14",
+        "date": "2026-12-14",
         "title": (
             "Robust Local-Unitary Rigidity of Stabilizer AME States"
         ),
