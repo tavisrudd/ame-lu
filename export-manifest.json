@@ -1,5 +1,5 @@
 {
-  "content_sha256": "2799d1aa5870646173a2f3e1077400b27d9bc4586ab7446d84eae0c799a85e22",
+  "content_sha256": "9c8fb62fa614f78eaa618d79f01b3bc2b38a073f91e7398308fb8d64355db946",
   "excluded_path_count": 9,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,17 +52,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "ded51f887864b821cab82a007d6993e479482f072cf64d8b8b4a4bccdfe2ae56",
+      "sha256": "fcd72637ffb87d7b15e42a9c7bd6183b9e41122a198a2eaec6bf8e7e716b5f77",
       "source_blob": null
     },
     {
-      "bytes": 16501,
+      "bytes": 16531,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "20cbde771b8bf290d987b247bc5c7c763245313cc38421d1bb27c64154fcdfb1",
-      "source_blob": "46e05608db19f830f4ee7e1e65588399b959cba1"
+      "sha256": "63c75db809e810c658205d24f8a4acb0c8bcd741db59bcf337fb942dea92b871",
+      "source_blob": "3528b67534a38b517c49a0c8595906874ccbb090"
     },
     {
       "bytes": 1092,
@@ -137,13 +137,13 @@
       "source_blob": "a4884f8b5e69b8e74560d66a4db249c316d843fa"
     },
     {
-      "bytes": 24214,
+      "bytes": 24418,
       "mode": "100644",
       "path": "release/RELEASE-MANIFEST.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "9a371aedbd43dfd66a2e3d8e3e35d66b58267985bdebebaf9dd8fd5580454f8a",
-      "source_blob": "b2db86e16f180cfdd71fcc182bfddff1c6c6c103"
+      "sha256": "76b2fabe5469f8c82d7d830d8b36b56e4074fbd29372196e644de42340ab4916",
+      "source_blob": "84f06588c10574c6c64b1c4b49cc956c98fc8a67"
     },
     {
       "bytes": 9188,
@@ -380,85 +380,85 @@
       "source_blob": "bae86aaf405611a076ea1e3c66322510891653b4"
     },
     {
-      "bytes": 705137,
+      "bytes": 705395,
       "mode": "100644",
       "path": "visual_proof/guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "428068006a694975a9ddbca8c14f93c6b65e108e9e5f7581a90911238a9d0781",
-      "source_blob": "3c2d0b54f81385bc898d5fee6b9b934863cde00c"
+      "sha256": "a1c9d76e23f319994efd781564e4094353c84350ad5fe4027a12a9da042d65f6",
+      "source_blob": "454447c165fe8a5ae4aa9b5c3dc18a274c36a1a2"
     },
     {
-      "bytes": 22699,
+      "bytes": 22899,
       "mode": "100644",
       "path": "visual_proof/guide.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "e0f095f8a14b60b1d6aba452f6e24d36e1013f6e173ce7e9c63e45c324d484fa",
-      "source_blob": "f9a6c31e0434b54361863a35a2e620049c93aba2"
+      "sha256": "b60ee662a88647b143221e8cdbcfc6d4a657bf786bea66111f251bf5e0abc40f",
+      "source_blob": "7d01f341a55026ddb16a85fc999ed393ef593e7f"
     },
     {
-      "bytes": 176634,
+      "bytes": 195601,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "e42d20da4cd75bd42cdb1e069cb25af3c7424a145e62306f286c25b7b99449fa",
-      "source_blob": "b79076bb852c5274db0ad0fb1e8b13ecec33b441"
+      "sha256": "8cc8fefcc97e17974249f4ccacfbdd5141a46e32c1b0230d03501e130f042d32",
+      "source_blob": "1395fd3b5a4eedabd48341733bda9b1078b4deec"
     },
     {
-      "bytes": 329871,
+      "bytes": 326878,
       "mode": "100644",
       "path": "visual_proof/pages/page-2.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "b128d599b6f390f6d6359238818e7fe058dc950efaf14bc262bfb15fa9030932",
-      "source_blob": "72dea3e993fcf02d7ff4fbf7d244c394ce83b6a4"
+      "sha256": "18629a83970f7aa8c2f7842fb3f21c44d33f5437d68fdd3d90919514afc76993",
+      "source_blob": "aa732ff441b8bb132343b18327e69ac9d7eb1f93"
     },
     {
-      "bytes": 363562,
+      "bytes": 366525,
       "mode": "100644",
       "path": "visual_proof/pages/page-3.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "96ca63c20c5a630bb0c8a878138ec77e18ae7e10f696fc80886b801eac792551",
-      "source_blob": "ebce6e0bcd5f745d79f970acb25206206cd7e567"
+      "sha256": "6334505b94d66e63a7b84c9f6173a359d04c58176ded0caa0a4bbc40dfc0ebb0",
+      "source_blob": "553562eebd54a9c69f5f2433603bcbc6c6480c47"
     },
     {
-      "bytes": 340882,
+      "bytes": 344181,
       "mode": "100644",
       "path": "visual_proof/pages/page-4.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "4037f0296167e4a4168bf44d50904396904a60a813eafb64b827813115d050fa",
-      "source_blob": "7d2107ed1a07ba9e17a0c1075cf818fc0332f7c9"
+      "sha256": "4757a9a6dac8a7e2516ab84900cc39d9c60372332ef166e0059fea382995360d",
+      "source_blob": "67896f6672bc78d65978f679a7a1547bce30ca50"
     },
     {
-      "bytes": 334841,
+      "bytes": 340005,
       "mode": "100644",
       "path": "visual_proof/pages/page-5.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "e80c19eaa85c3c7e2ed407d4976b0e6e0aae863ac27107920718f53e98636356",
-      "source_blob": "3745256bdad83052a6e256a103ce3a41cb14a762"
+      "sha256": "f6ebc1c41886c17d7039c98d6d5d9eca75892974ea6e0a9ee3f36f41aacc6c69",
+      "source_blob": "b76060e27b9b216a63054b590ba32b39a021f439"
     },
     {
-      "bytes": 291281,
+      "bytes": 298078,
       "mode": "100644",
       "path": "visual_proof/pages/page-6.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "c32957d2a0e0d981fc1d4b68d5a1288cc9918b78e054cf6ecb860a4651731779",
-      "source_blob": "095e31a00f38c616e10366ed419b9a2f3f90f1ff"
+      "sha256": "996ede470f902668496c2ce2fbc56b432c3aa37bf89ba8d0ab89954ff9d23b22",
+      "source_blob": "b611f30170611938e055610ace112ac53ed5a86a"
     },
     {
-      "bytes": 325554,
+      "bytes": 332800,
       "mode": "100644",
       "path": "visual_proof/pages/page-7.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "5b48c91be6a78d480958d4f4b3e03b07011fedf00ee250d34ca61842fecbeff6",
-      "source_blob": "22ba9e6eae95b0da35d9cdddf60611c6af3c3484"
+      "sha256": "37e764f259c1b953c9addd47367e9d9cdc0226aa96106e153b369f4a18f2971d",
+      "source_blob": "d219b5694034c4abf29184dd8692506ca6ffd6fb"
     }
   ],
   "github": "tavisrudd/ame-lu",
