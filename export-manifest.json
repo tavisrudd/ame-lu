@@ -1,5 +1,5 @@
 {
-  "content_sha256": "51c94e1ceb748ba7cf9959da4f0fd9b92bdea2d7dfefeda021d2b84039a03649",
+  "content_sha256": "2799d1aa5870646173a2f3e1077400b27d9bc4586ab7446d84eae0c799a85e22",
   "excluded_path_count": 9,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "7a6e4c1d153cf1c1b8e793446b68e5409d58c6556769b2f91e237ab9703d8797",
+      "sha256": "ded51f887864b821cab82a007d6993e479482f072cf64d8b8b4a4bccdfe2ae56",
       "source_blob": null
     },
     {
@@ -137,13 +137,13 @@
       "source_blob": "a4884f8b5e69b8e74560d66a4db249c316d843fa"
     },
     {
-      "bytes": 24016,
+      "bytes": 24214,
       "mode": "100644",
       "path": "release/RELEASE-MANIFEST.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "b1689789871dfa018f0972cc332d266439e488fdf830694f8c6b37092212eb1e",
-      "source_blob": "722b3394929a83129102f3f3616dfdc10a3d2d4b"
+      "sha256": "9a371aedbd43dfd66a2e3d8e3e35d66b58267985bdebebaf9dd8fd5580454f8a",
+      "source_blob": "b2db86e16f180cfdd71fcc182bfddff1c6c6c103"
     },
     {
       "bytes": 9188,
