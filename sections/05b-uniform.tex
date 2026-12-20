@@ -31,7 +31,7 @@ Up to phase, \(U=K\bigotimes_i e^{ih_i}\) with traceless Hermitian
  \left(\sum_i\lVert h_i\rVert_F^2\right)^{1/2}
  \leq\pi\sqrt{q/3}\,\varepsilon .
 \]
-\end{theorem}
+\end{theorem}\ReaderPlate{2}\ReaderInteractive{match}\uses{thm:atlas-classification, lem:pauli-phase-correction, prop:half-set-direct-sum, lem:balanced-cut-comparison}
 
 In particular, for any fixed pair in distinct product-Clifford orbits
 the minimum product-unitary defect is strictly greater than \(1/4\),
@@ -101,6 +101,7 @@ inequality.  The angle from \(A(a)\) to \(W_{F(a)}\) is below
 invariance puts \(W_{F(a)+F(c)}\) and \(W_{F(a+c)}\) at angle below
 \(\pi/2\).  Orthogonality forces \(F\) to be additive.
 
+\ReaderScope{par:single-site-rounding}{Rounding a local factor}%
 On the matrix space the unitaries \(D_a(X)=W_{F(a)}^\dagger X W_a\)
 now multiply up to phase according to addition of labels.  Average
 the orthogonal projectors onto the lines \(\mathbb C D_a(U)\), where
@@ -123,6 +124,7 @@ projectors deletes every off-diagonal entry, leaving eigenvalues
 \]
 The largest is \(\nu(0)\), and the Rayleigh quotient is
 \(\sum_v\nu(v)^2\).  Restoring indices, put \(V_i=K_i^\dagger U_i\)
+\ReaderScopeEnd %
 and \(p_i=1-\nu_i(0)\).  We have
 \[
  p_i\leq b_i=1-\sum_v\nu_i(v)^2<1/4,\qquad
@@ -136,6 +138,7 @@ In particular \(p_i<0.147\) for all \(i\).  In every pair some
 By \eqref{eq:atlas-frame-compatibility} and
 Theorem~\ref{thm:atlas-classification}, the label map of
 \(K=\bigotimes_i K_i\) sends \(L_\psi\) onto \(L_\phi\).
+\ReaderScope{par:half-supported-translates}{Half-supported Pauli translates}%
 For a balanced cut \(A,B\), Lemma~\ref{lem:pauli-phase-correction}
 therefore gives a label \(v\) on \(A\) with
 \(K^\dagger\phi\in\mathbb C W_v\psi\).  We show that \(v=0\).
@@ -157,6 +160,7 @@ Projecting onto labels nonzero at \(i\in A\) gives
  \Pr\{(v+K_A Y)_i\ne0\}
  \leq(\sqrt{p_i}+\varepsilon)^2<0.41 .
 \end{equation}
+\ReaderScopeEnd %
 
 Each row of \(K_A Y\) is a sum of independent increments with
 nonzero probabilities \(p_j\), since every block of \(K_A\) is
@@ -254,7 +258,7 @@ For every stabilizer \(\AME(2m,q)\) state \(\psi\), \(m\geq2\),
  R_{\mathrm{opt}}(\psi)\geq\min\{1/4,2/\sqrt q\},\qquad
  R_{\mathrm{opt}}(\psi)=2/\sqrt q\quad(q\geq64).
 \]
-\end{theorem}
+\end{theorem}\uses{thm:uniform-transport, rem:radius-sandwich, lem:stabilizer-overlap-gap}
 
 \begin{proof}
 Apply Theorem~\ref{thm:uniform-transport} with \(\phi=\psi\) below

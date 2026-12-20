@@ -68,7 +68,7 @@ and coefficients.  If \(U_i\in U(q)\) and
        (U_1\otimes\cdots\otimes U_r)^\dagger ,
 \]
 then every \(U_i\) is Clifford.
-\end{proposition}
+\end{proposition}\uses{lem:diagonal-axes}
 
 \begin{proof}
 View \(R\) and \(R'\) as tensors in the local Hilbert--Schmidt spaces.
@@ -91,7 +91,7 @@ indexed by the same parties.  If every
 party belongs to a set \(S\) of at least three parties for which both
 reduced operators \(\rho^\psi_S\) and \(\rho^\phi_S\) are Weyl-diagonal
 with complete local support, then every local factor is Clifford.
-\end{corollary}
+\end{corollary}\uses{prop:full-weyl-marginal}
 
 \begin{proof}
 Partial trace gives a product-unitary equivalence of the two reduced
@@ -113,7 +113,7 @@ each \(i\in A\) the coordinate projection
  p_i:L(A)\longrightarrow\F_q^2
 \]
 is bijective.
-\end{proposition}
+\end{proposition}\ReaderPlate{1}\ReaderInteractive{cut}
 
 \begin{proof}
 The projective label group \(L\) has order \(q^{2m}\).  Restrict its
@@ -136,7 +136,7 @@ Let \(\lvert\psi\rangle,\lvert\phi\rangle\) be stabilizer
 \(\AME(2m,q)\) states with \(m\geq2\).  If a product unitary on an \((m+1)\)-set \(A\)
 carries \(\rho^\psi_A\) to \(\rho^\phi_A\), then every local factor on
 \(A\) is Clifford.
-\end{proposition}
+\end{proposition}\uses{prop:stabilizer-ame-support, prop:full-weyl-marginal}
 
 \begin{proof}
 By \((2.3)\),
@@ -247,7 +247,7 @@ summand is \(L(A_j)\), and therefore
 Thus these \(m\) minimum-support subgroups determine the full stabilizer
 label group.  Moreover, no collection of fewer than \(m\)
 minimum-support subgroups can span \(L\).
-\end{proposition}
+\end{proposition}\uses{prop:stabilizer-ame-support}
 
 \begin{proof}
 The kernel of \(\operatorname{pr}_{B^c}\) is \(L(B)=\{0\}\) by the AME
@@ -352,7 +352,7 @@ then for any prescribed \(m\)-party set \(C\), the correcting label
 \(v\) may be chosen uniquely with support contained in \(C\).  No prescribed
 set of fewer than \(m\) parties can support corrections for every possible
 character discrepancy.
-\end{lemma}
+\end{lemma}\uses{prop:half-set-direct-sum}
 
 \begin{proof}
 The state \(U\lvert\psi\rangle\) is stabilized on the same Pauli axes as
@@ -407,7 +407,7 @@ label lies in \(L_\psi^\perp=L_\psi\).  Thus the displayed injection of
 \end{proof}
 
 \begin{corollary}[Finite recognition bound]
-\label{cor:finite-recognition}
+\label{cor:finite-recognition}\uses{lem:pauli-phase-correction}
 Let \(\psi\) and \(\phi\) be stabilizer \(\AME(2m,q)\) states,
 \(q=p^e\) and \(m\geq2\), given by check matrices for their additive
 label spaces.  The AME property is an input promise, not a condition
@@ -452,7 +452,7 @@ factor \((2m)!\).  For one state,
  =q^{2m}|\operatorname{Aut}_{\mathrm{tr}}(\psi)|
  \leq q^{2m}|\operatorname{Sp}_{2e}(\F_p)|.
 \]
-\end{corollary}
+\end{corollary}\uses{thm:atlas-classification, lem:pauli-phase-correction, prop:half-set-direct-sum}
 
 \begin{proof}
 Mapping the two graph subspaces into one another is exactly the block
@@ -516,7 +516,7 @@ simultaneous \(\mathrm{SL}_2(q)\)-conjugacy class of the ordered fundamental
 holonomies is a complete fixed-party LU invariant.  The corresponding
 symmetry algebra and its five prime-field types are identified intrinsically
 in Section~\ref{sec:endomorphism-algebra}.
-\end{corollary}
+\end{corollary}\uses{cor:finite-recognition}
 
 \begin{proof}
 Suppose first that
@@ -669,7 +669,7 @@ Let \(\lvert\psi\rangle\) be a stabilizer \(\AME(2m,q)\) state with
  parties each and has \(\lvert\psi\rangle\) as a ground state is a scalar
  multiple of the identity.
 \end{enumerate}
-\end{proposition}
+\end{proposition}\uses{prop:stabilizer-ame-support, prop:half-set-direct-sum}
 
 \begin{proof}
 (i) By \((2.3)\) and Proposition~\ref{prop:stabilizer-ame-support},
@@ -784,7 +784,7 @@ Section~\ref{sec:quantitative}.
 The next consequence removes the unitarity assumption from exact rigidity.
 
 \begin{corollary}[Stochastic conversion]
-\label{cor:stochastic-conversion}
+\label{cor:stochastic-conversion}\uses{cor:finite-recognition}
 Let \(\lvert\psi\rangle,\lvert\phi\rangle\) be stabilizer
 \(\AME(2m,q)\) states with \(m\geq2\), let \(\pi\) be a party
 permutation, and let \(A_1,\ldots,A_{2m}\) be linear operators on
@@ -801,7 +801,7 @@ the optimal probability of exact single-copy conversion is one if the
 states are LC equivalent and zero otherwise; and
 Corollary~\ref{cor:finite-recognition} decides which, with an unknown
 party relabelling handled as there.
-\end{corollary}
+\end{corollary}\uses{thm:lu-lc-rigidity}
 
 \begin{proof}
 Replacing \(\psi\) by the stabilizer AME state \(\pi\lvert\psi\rangle\),
@@ -881,6 +881,7 @@ arbitrary logical unitary \(R\) need not preserve it.
 Let \(\lvert\Phi\rangle=q^{-1/2}\sum_x\lvert x,x\rangle\), and use the
 Choi convention
 \(\lvert\psi\rangle=(I\otimes V_\psi)\lvert\Phi\rangle\) and
+\ReaderScope{par:logical-unitary}{Logical unitary in Choi coordinates}%
 \(\lvert\phi\rangle=(I\otimes V_\phi)\lvert\Phi\rangle\).
 Writing \(U_{\mathrm{phys}}=\bigotimes_iU_i\), unitarity and the
 isometry relation give \(L^\dagger L=I\), hence \(L\in U(q)\).
@@ -902,6 +903,7 @@ since \(\overline{X(a)}=X(a)\) and
 normalizer.  Taking adjoints preserves the normalizer as well, and
 \(U^T=(\overline U)^\dagger\).  Thus transposition preserves the
 finite-field Clifford group, and \(L\) is Clifford.
+\ReaderScopeEnd %
 \end{proof}
 
 The recognition procedure is constructive for these encoders.  Given check

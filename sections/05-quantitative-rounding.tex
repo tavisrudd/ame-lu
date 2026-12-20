@@ -255,7 +255,7 @@ If \(D^2=\sum_j\lVert h_j\rVert_F^2\leq q/4\), then
  \leq\pi\sqrt q\,\varepsilon(U).
 \]
 No bound on \(\sum_j\lVert h_j\rVert_{\mathrm{op}}\) is assumed.
-\end{proposition}
+\end{proposition}\uses{lem:balanced-cut-comparison}
 
 \begin{proof}
 \medskip\noindent\emph{Weyl amplitudes and the balanced cut.}
@@ -404,7 +404,7 @@ Before the exact-symmetry step, the recovered local Cliffords obey
  \leq8\varepsilon(U)                                 \tag{6.5}
 \]
 at every party.
-\end{theorem}
+\end{theorem}\uses{lem:quantitative-cleaning-commutator, lem:nested-weyl-rounding, lem:chord-centered-logarithm, lem:stabilizer-overlap-gap, prop:main-residual-stability}
 
 \begin{proof}
 \medskip\noindent\emph{Local Clifford frames.}
@@ -486,7 +486,7 @@ exact intertwiner is fixed.  This separates the cost of finding the correct
 orbit from stability within that orbit.
 
 \begin{corollary}[Relative intertwiner rounding]
-\label{cor:relative-intertwiner-rounding}
+\label{cor:relative-intertwiner-rounding}\uses{thm:cleaning-global-rounding}
 Let \(\lvert\psi\rangle,\lvert\phi\rangle\) be stabilizer
 \(\AME(2m,q)\) states as in
 Theorem~\ref{thm:cleaning-global-rounding}, and suppose that
@@ -519,7 +519,7 @@ selection,
 \]
 Thus the stability constants are independent of the party count; the
 certified radius remains \(R^{\mathrm{clean}}_{n,q}\).
-\end{corollary}
+\end{corollary}\uses{thm:cleaning-global-rounding}
 
 \begin{proof}
 Set \(W=B^\dagger U=\bigotimes_iB_i^\dagger U_i\).  Since \(B\psi\) and
@@ -561,7 +561,7 @@ for every \((m+1)\)-set \(A\) and \(i,j\in A\).  Consequently
 product-Pauli correction \(W_vK\) is an exact symmetry of \(\psi\).
 For any prescribed \(m\)-party set, there is a unique such correction
 label \(v\) supported on that set.
-\end{proposition}
+\end{proposition}\uses{lem:pauli-phase-correction, lem:quantitative-cleaning-commutator, lem:nested-weyl-rounding, thm:atlas-classification}
 
 \begin{proof}
 Fix \(A\), distinct \(i,j\in A\), and put
@@ -634,7 +634,7 @@ A Pauli correction does not obstruct the logical action of a
 chosen encoder.
 
 \begin{corollary}[Logical Clifford rounding]
-\label{cor:logical-clifford-rounding}
+\label{cor:logical-clifford-rounding}\uses{prop:robust-linear-atlas, thm:cleaning-global-rounding}
 Under the hypotheses and radius of
 Proposition~\ref{prop:robust-linear-atlas}, choose party \(i\) as the logical
 leg, and let \(L_i\) be the Choi-associated logical unitary approximately
@@ -646,6 +646,7 @@ is an exactly transversally realizable logical Clifford \(L_i'\) such that
 \]
 \end{corollary}
 
+\uses{prop:robust-linear-atlas}%
 \begin{proof}
 Write the exact symmetry supplied by the proposition as
 \(W_vK\), where \(K=\bigotimes_jK_j\).  The projection of the stabilizer
@@ -703,7 +704,7 @@ If \(\varepsilon<R^{\mathrm{clean}}_{2m,q}\), there is a logical Clifford
 In particular, the leakage-only condition
 \(\ell<\min\{1/(64q),1/(128\pi^2 n)\}\), where \(n=2m\), suffices for
 the same estimate with \(\sqrt{2\ell}\) in place of \(\varepsilon\).
-\end{corollary}
+\end{corollary}\uses{thm:cleaning-global-rounding}
 
 \begin{proof}
 Choose a unitary polar factor \(Q\) of \(A\), extending the partial
@@ -789,7 +790,7 @@ sharpen both bounds.
 
 
 \begin{proposition}[Dimension obstruction for the spectral chart]
-\label{prop:spectral-chart-obstruction}
+\label{prop:spectral-chart-obstruction}\uses{thm:cleaning-global-rounding}
 Let \(q=p^e\), \(n=2m\), and \(m\geq2\).  Let \(\psi\) be a
 stabilizer \(\AME(n,q)\) state with
 \[
@@ -800,7 +801,7 @@ There is a one-party unitary perturbation \(U\) with
 Theorem~\ref{thm:cleaning-global-rounding} satisfies both its spectral-spread
 condition and its collective bound.  Consequently a radius retaining both
 conditions is at most \(\sqrt{6/q}\) on every such family.
-\end{proposition}
+\end{proposition}\uses{lem:stabilizer-overlap-gap}
 
 \begin{proof}
 Put \(\omega=e^{2\pi i/3}\) and
@@ -831,7 +832,7 @@ semicircle obstruction on the first party.
 \end{proof}
 
 \begin{remark}[Matching bounds on linearly growing families]
-\label{rem:radius-sandwich}
+\label{rem:radius-sandwich}\uses{thm:cleaning-global-rounding, prop:spectral-chart-obstruction}
 For a fixed stabilizer \(\AME(2m,q)\) target, let \(R_{\mathrm{opt}}(\psi)\)
 be the supremal radius for which every product unitary of smaller defect
 admits the exact-symmetry decomposition with spectral spread at most \(\pi\)
@@ -856,7 +857,7 @@ of Proposition~\ref{prop:complementary-marginal-tests}.  No reconstruction
 of the local unitaries is needed to establish this entry condition.
 
 \begin{corollary}[Marginal-certified rounding]
-\label{cor:marginal-certified-rounding}
+\label{cor:marginal-certified-rounding}\uses{thm:cleaning-global-rounding}
 Let \(\psi\) be a stabilizer \(\AME(2m,q)\), \(m\geq2\), and suppose
 the tested state is \(U|\psi\rangle\langle\psi|U^\dagger\) for a product
 unitary \(U\).  Put \(R=R^{\mathrm{clean}}_{2m,q}\) and
@@ -873,6 +874,7 @@ In particular, every factor rounds within \(8\eta(\gamma)\), and the
 collective residual bound is \(\pi\sqrt q\,\eta(\gamma)\).
 \end{corollary}
 
+\uses{prop:complementary-marginal-tests}%
 \begin{proof}
 Write \(F=|\langle\psi|U|\psi\rangle|^2\).
 Equation~\eqref{eq:complementary-fidelity} gives \(F\geq1-\gamma/\nu_*\),

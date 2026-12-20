@@ -6,14 +6,14 @@
   "public_export": {
     "artifacts": [
       {
-        "bytes": 1491,
+        "bytes": 1514,
         "path": "Makefile",
-        "sha256": "bc22dbadf76e2659dd8b41f26638bdfb1bc04c69625cdbb2a7996f57c582d804"
+        "sha256": "1eb28165c35c88550937cc87002418d1eb4764b6a93ce9682af67d245d73bedf"
       },
       {
-        "bytes": 403346,
+        "bytes": 403483,
         "path": "ame-lu.pdf",
-        "sha256": "086f1d783cb5e89e36cdae533993ea3a3eaf0fe80264eb4bc2109a1399ff117f"
+        "sha256": "dfe466def3a3c3d1e33a3f5ab554c2bfc103e85194b0a7da301f7a2cc64f284a"
       },
       {
         "bytes": 2682,
@@ -36,9 +36,14 @@
         "sha256": "187e03eb0106383ebcd2aebcd0c728bb0a265591ca1ceffda277c90302044723"
       },
       {
-        "bytes": 4625,
+        "bytes": 4652,
         "path": "main.tex",
-        "sha256": "ca6a1ba96769b6af42de1d2bcdf1ffff66a76d88320afd87be3261f27d6563b8"
+        "sha256": "b6065afa869e3ca4b2183929e97230dc8ad74ca640bd226e143507d549d531b5"
+      },
+      {
+        "bytes": 1755,
+        "path": "reader-annotations.tex",
+        "sha256": "4f43baf6581ea30075e343a3bafb6328b751c1ca16d27b322fb1e81a150cabc6"
       },
       {
         "bytes": 32329,
@@ -46,14 +51,14 @@
         "sha256": "3ab041080673a16ff937f091a7eb98c42ca494e7c509addc62781c72704ff307"
       },
       {
-        "bytes": 9188,
+        "bytes": 9260,
         "path": "release/verify_release.py",
-        "sha256": "74d3e6437f38055c7a16f52b6e578c17eca213d53646225c865fd0beeb19e4a3"
+        "sha256": "74454d24d2e9573e8427d5c1ad308b21367f49dfaaa8c49239ec588c21857c40"
       },
       {
-        "bytes": 16951,
+        "bytes": 17193,
         "path": "sections/01-introduction.tex",
-        "sha256": "95e4907fede7184e87dc22cf8a4acde76d986b9671dd5d43d29a80c0d7fdc997"
+        "sha256": "4d53fcbcc72ac1f6f5ef7d5dfd7131e81ab0a0d5e88b86603feb8a22940dfbd5"
       },
       {
         "bytes": 3682,
@@ -61,44 +66,44 @@
         "sha256": "3269f501922c555009d18110d7b6d760cf6b57fd1d27417fe53189c8d5521c86"
       },
       {
-        "bytes": 41868,
+        "bytes": 42435,
         "path": "sections/03-exact-rigidity-atlas.tex",
-        "sha256": "6e21bdf7e8a10542212acd0094faf84967931b79a5b13c7c432a1fd8b222fd08"
+        "sha256": "0c0f2cc8c14078339a270bd8885e164caed5eb6078f6cb099c51423a7f7497d3"
       },
       {
-        "bytes": 5640,
+        "bytes": 5683,
         "path": "sections/03a-marginal-verification.tex",
-        "sha256": "74e922dc68cef7941fa25e623e7c39806fd47f872c25cd9e1bf7160b86b9537d"
+        "sha256": "05574c0b61d8649a6635fd12f2b6420601d9ffc00865b45803b7fd24e2206a0c"
       },
       {
-        "bytes": 4551,
+        "bytes": 4590,
         "path": "sections/03b-fast-recognition.tex",
-        "sha256": "2c118026c6c08876936e822c937ef39364515e6e7faf3d91caf4faff57b96b07"
+        "sha256": "c59239de10c74c012ddfd590a8c919a547c1e5b3bdc98b621938f51a0bdb5bb5"
       },
       {
-        "bytes": 11125,
+        "bytes": 11217,
         "path": "sections/04-prime-endomorphism-algebra.tex",
-        "sha256": "e8da315b0e164c56449d4aa328dece3af8167f0b499271418398d48b2d84cb9d"
+        "sha256": "f49f15726505ef53b39fc423151975c42a4939d15415d9916f3cbfe65b7d84f1"
       },
       {
-        "bytes": 37857,
+        "bytes": 38583,
         "path": "sections/05-quantitative-rounding.tex",
-        "sha256": "4034b9822e6262aa8f1aaf7f9e9ad59f9cff361df76fe89f5a2c0b6df1b313ad"
+        "sha256": "d9f4420f46d69c5858767020897c813097e3c0be3a6052b1888e4205ce3efeda"
       },
       {
-        "bytes": 13181,
+        "bytes": 13591,
         "path": "sections/05b-uniform.tex",
-        "sha256": "d7216590408c0ee32fdfc68334e8c336e78246909eca60db71d75afa28a34fec"
+        "sha256": "b9704cab3e7817f71dee42c3218ddae81e87a8d53d5c96eaee851d29e43702d1"
       },
       {
-        "bytes": 5305,
+        "bytes": 5431,
         "path": "sections/05c-operational.tex",
-        "sha256": "9a9e920c010ef843683027ef9e59b453d653ae258803beb9032fdd7185083ebe"
+        "sha256": "e83b37b215dc27b59a200528ed657f56212569d9467274e1645856a60829416f"
       },
       {
-        "bytes": 9920,
+        "bytes": 10220,
         "path": "sections/06-paths.tex",
-        "sha256": "24f6aa901c9bd8c9087e0b0dfbc0a64427f3f88bf40771ea80de8d35400c2977"
+        "sha256": "82b7405a239f924954929851eaf68ba3ff0c3c10ac5fa466f210bd95e07e53f5"
       },
       {
         "bytes": 1116,
@@ -111,9 +116,9 @@
         "sha256": "a7aea80c74cc893f06bcc8119f20e76ec2483b8a7f99481e9ef800bd45a2db0a"
       },
       {
-        "bytes": 11870,
+        "bytes": 12295,
         "path": "sections/A-secondary-quantitative.tex",
-        "sha256": "4c436d53ceafd34841dfa9327c785a46e127ba593ccaccb573f69c6a1d08aa0d"
+        "sha256": "456372e975f0039a125810885fe7e3e76caea6ec0d533f0f8711fb789582dfef"
       },
       {
         "bytes": 2850,
@@ -121,9 +126,9 @@
         "sha256": "f5747e9f3a2eac151eea1a7d766f7b96b3f56c6f18667e348c634351d3bacfd8"
       },
       {
-        "bytes": 6966,
+        "bytes": 7076,
         "path": "sections/C-marginal-verification.tex",
-        "sha256": "de8acdc431ebc12a0d0ec47609d6101607fd88605d7ee941e2dc572b06bd8442"
+        "sha256": "888bc75794bbb8c373562833e709da32446d74893d4ae5e6ba73198653dcf688"
       },
       {
         "bytes": 4348,
@@ -166,19 +171,19 @@
         "sha256": "f6820c9701e9a6211496572705d037f87ab59ab8f31cf74590e03254af6da471"
       },
       {
-        "bytes": 705395,
+        "bytes": 705375,
         "path": "visual_proof/guide.pdf",
-        "sha256": "a1c9d76e23f319994efd781564e4094353c84350ad5fe4027a12a9da042d65f6"
+        "sha256": "643e39a866718f6ec777069bafad0e0b49403fd48b6573fdf0e7cb9c5b67bdf0"
       },
       {
-        "bytes": 22899,
+        "bytes": 22909,
         "path": "visual_proof/guide.tex",
-        "sha256": "b60ee662a88647b143221e8cdbcfc6d4a657bf786bea66111f251bf5e0abc40f"
+        "sha256": "d01bdddc8ab5010052964eddf059f06a4df03bcd539a87592c36a5cca1d5d2b7"
       },
       {
-        "bytes": 195601,
+        "bytes": 191815,
         "path": "visual_proof/pages/page-1.png",
-        "sha256": "8cc8fefcc97e17974249f4ccacfbdd5141a46e32c1b0230d03501e130f042d32"
+        "sha256": "cdf1b2d9986ddf9e61a17529d975f1ab7467ffe5bcfeb93103c8d98cd0c2a875"
       },
       {
         "bytes": 326878,
@@ -211,7 +216,7 @@
         "sha256": "37e764f259c1b953c9addd47367e9d9cdc0226aa96106e153b369f4a18f2971d"
       }
     ],
-    "tree_sha256": "e60043ec96c53a8557a24a5b8926f145f6e223f8c54537de38baf92fd69b869f"
+    "tree_sha256": "8fa56e67568a19711d18623f6239614aa6e3cc481aa07d26a8012a004f69d891"
   },
   "formal_companion": {
     "artifacts": [

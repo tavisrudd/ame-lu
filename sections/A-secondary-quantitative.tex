@@ -109,7 +109,7 @@ local dimension \(q\).  Then \(\operatorname{Lie}(G(\psi))=i\mathbb RI\),
 and \(G(\psi)/U(1)\cdot I\) is finite.  In particular every
 \(\AME(2m,q)\) state with \(m\geq2\), stabilizer or not, has finite
 product-unitary symmetry group modulo global phase.
-\end{theorem}
+\end{theorem}\uses{lem:product-lie, lem:local-generator-isometry}
 
 \begin{proof}
 The set \(\{U\in U(q^n):U\lvert\psi\rangle\in\mathbb C\lvert\psi\rangle\}\)
@@ -117,11 +117,13 @@ is a closed subgroup, so \(G(\psi)=P\cap\{\cdots\}\) is a closed subgroup
 of \(P\) and hence a compact Lie group.  Let
 \(X\in\operatorname{Lie}(G(\psi))\).  By Lemma~\ref{lem:product-lie},
 \(X=iL\) with \(L=\sum_jH_j^{(j)}\) Hermitian; write \(L=M+cI\) as above.
+\ReaderScope{par:symmetry-flow}{One-parameter symmetry group}%
 Each \(e^{itL}\) fixes the ray of \(\lvert\psi\rangle\), so
 \(e^{itL}\lvert\psi\rangle=\lambda(t)\lvert\psi\rangle\) with
 \(\lambda(t)=\langle\psi\rvert e^{itL}\lvert\psi\rangle\) unimodular and
 smooth in \(t\).  Differentiating at \(t=0\) shows that
 \(\lvert\psi\rangle\) is an eigenvector of the Hermitian operator \(L\),
+\ReaderScopeEnd %
 say \(L\lvert\psi\rangle=\mu\lvert\psi\rangle\) with \(\mu\) real.  Pairing
 with \(\lvert\psi\rangle\) and using \(\langle M\rangle=0\) gives
 \(\mu=c\), hence \(M\lvert\psi\rangle=0\).  By
@@ -157,10 +159,10 @@ can have positive-dimensional local-unitary symmetry
 \cite[Lemma~2]{SlowikSawickiMaciazek2021}.  Thus pairwise maximal mixing,
 not merely criticality of the state, is what eliminates continuous product
 symmetries.
-\end{remark}
+\end{remark}\ReaderCites{Wirthmuller2011, EnglbrechtKraus2020, Tan2026, SlowikSawickiMaciazek2021}
 
 \begin{remark}[Two-uniformity does not identify the group]
-\label{rem:two-uniform-not-clifford}
+\label{rem:two-uniform-not-clifford}\uses{thm:lu-lc-rigidity}
 The equal-phase CSS state of \(C=\mathrm{RM}(1,4)\leq\F_2^{16}\) is
 \(2\)-uniform because \(d(C)=8\) and \(d(C^\perp)=4\).  Yet
 \(T^{\otimes16}\), \(T=\diag(1,e^{i\pi/4})\), fixes it: all codeword
@@ -170,7 +172,7 @@ and Theorem~\ref{thm:lu-lc-rigidity} supply that second conclusion.
 \end{remark}
 
 \begin{corollary}[Discrete product-unitary symmetry]
-\label{cor:discrete-lu-symmetry}
+\label{cor:discrete-lu-symmetry}\uses{thm:lu-lc-rigidity}
 For a stabilizer AME state as in Theorem~\ref{thm:lu-lc-rigidity}, let
 \(G\leq U(q)^{2m}\) be its local-factor tuple group and let
 \(\widetilde G\leq U(q)^{2m}\rtimes S_{2m}\) also allow party
@@ -184,7 +186,7 @@ groups.  If \(\Pi\) is the realized party-permutation group, then
 \]
 This extension splits exactly when the realized permutations admit a
 homomorphic choice of projective product-unitary lifts.
-\end{corollary}
+\end{corollary}\uses{thm:lu-lc-rigidity}
 
 \begin{proof}
 Theorem~\ref{thm:lu-lc-rigidity} puts every local factor in the finite
@@ -218,7 +220,7 @@ If \(t\leq\frac12\) then
 In particular \(D\leq\sqrt{6q/5}\,\varepsilon(U)\leq1.096\sqrt q\,
 \varepsilon(U)\), and \(\varepsilon(U)^2/D^2\to q^{-1}\) as \(t\to0\) through positive values,
 uniformly in \(n\).
-\end{theorem}
+\end{theorem}\uses{lem:local-generator-isometry}
 
 \begin{proof}
 Since the sites commute, \(U=e^{iM}\) with
@@ -239,9 +241,10 @@ Substitution into
 and its stated consequences.
 \end{proof}
 
-The constant \(\sqrt{6/5}=1.0954\ldots\) is therefore sharp to within about
-ten percent: the true asymptotic constant is \(\sqrt q\), and the excess is
-the cubic Taylor cutoff, not structure.
+The factor \(\sqrt{6/5}=1.0954\ldots\) in
+\(D\leq\sqrt{6/5}\,\sqrt q\,\varepsilon(U)\) is therefore sharp to within
+about ten percent: as \(t\to0\) it can be replaced by a factor tending to
+\(1\), and the excess is the cubic Taylor cutoff, not structure.
 
 \begin{remark}[The stability constant is a Fisher metric]
 \label{rem:fisher-isotropy}
@@ -255,7 +258,7 @@ Thus \(2\)-uniformity makes the Fisher form a flat multiple of the Euclidean
 form on traceless one-site generators.  This determines the local constant;
 it does not give a state-independent radius in the ambient product-unitary
 group.
-\end{remark}
+\end{remark}\ReaderCites{BraunsteinCaves1994}
 
 \paragraph{Comparison with the main theorem.}
 Theorem~\ref{thm:two-uniform-stability} is a local estimate in a chosen

@@ -25,7 +25,7 @@ with exact endpoints.  If \(T(0)^\dagger T(1)\) is nonscalar, then
  \ \geq\ \max\left\{\frac14,\,
  1-\frac{55}{24}\left(\frac{16}{25}\right)^m\right\}.
 \]
-\end{theorem}
+\end{theorem}\ReaderPlate{5}\ReaderInteractive{path}\uses{prop:endpoint-separation}
 
 The endpoints may even implement the same logical gate up to phase.
 Eastin and Knill prove finiteness of the projective logical image
@@ -53,7 +53,7 @@ Every nonscalar exact product unitary \(U\) for the above encoder satisfies
  \sum_{i=1}^N p_i(U)\geq m .
 \]
 Equality is attained for every additive stabilizer \(\AME(2m,q)\).
-\end{proposition}
+\end{proposition}\ReaderCites{Tan2026}
 
 Ehara and Haruna bound the sum of local spectral arc widths for
 a nonzero logical phase difference \cite[Theorem~3]{EharaHaruna2026}.
@@ -202,11 +202,13 @@ The optimal lower bound on peak leakage remains open.
 \subsection{Which low-leakage gates can be joined?}
 
 For stabilizer AME encoders, rounding and the path bound together
+\ReaderScope{par:path-target-encoder}{Target encoder for imperfect endpoints}%
 give a criterion even when the endpoints are imperfect.  Fix \(V,W\)
 as in Corollary~\ref{cor:uniform-encoder} and write
 \(\ell_{V,W}(T)=1-q^{-1}\|W^\dagger TV\|_F^2\).
+\ReaderScopeEnd %
 
-\begin{corollary}[Components at low leakage]\label{cor:leakage-components}
+\begin{corollary}[Components at low leakage]\label{cor:leakage-components}\uses{thm:path-barrier}
 Each path component of the physical product unitaries satisfying
 \(\ell_{V,W}<1/4\) that meets \(\ell_{V,W}\leq1/32\) contains
 exactly one ray of exact physical conversions from \(V\) to \(W\).
@@ -215,7 +217,7 @@ Conversely every such ray occurs.  Two gates with leakage at most
 same physical ray.  If their rounded rays differ, any continuous product
 path joining them reaches the full bound of
 Theorem~\ref{thm:path-barrier}.
-\end{corollary}
+\end{corollary}\ReaderPlate{6}\ReaderInteractive{components}\uses{cor:uniform-encoder, thm:path-barrier}
 
 \begin{proof}
 For \(T\) of leakage \(\ell\leq1/32\) use the decomposition

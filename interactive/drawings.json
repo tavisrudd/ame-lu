@@ -1,0 +1,38 @@
+{
+  "fig:axis-recovery": {
+    "kind": "crop",
+    "number": 1,
+    "clip": [
+      76,
+      74,
+      520,
+      216
+    ],
+    "alt": "Contractions of a diagonal tensor. A single coordinate produces rank one and identifies an axis.",
+    "file": "ame-1.png"
+  },
+  "fig:operator-holonomy": {
+    "kind": "crop",
+    "number": 2,
+    "clip": [
+      76,
+      467,
+      520,
+      651
+    ],
+    "alt": "Three transition maps along overlapping minimum supports return to the first site and define a holonomy.",
+    "file": "ame-2.png"
+  },
+  "fig:defect-landscape": {
+    "kind": "crop",
+    "number": 3,
+    "clip": [
+      76,
+      379,
+      520,
+      543
+    ],
+    "alt": "Schematic defect landscape showing the local radius, cleaning threshold and gap to product Cliffords outside the symmetry group.",
+    "file": "ame-3.png"
+  }
+}

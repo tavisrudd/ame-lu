@@ -30,6 +30,7 @@ PAPER_FILES = (
     "Makefile",
     "ame-lu.pdf",
     "main.tex",
+    "reader-annotations.tex",
     "refs.bib",
     "release/verify_release.py",
     "software/prime-recognition/README.md",
@@ -208,11 +209,11 @@ def add_file(tar: tarfile.TarFile, source: Path, arcname: str) -> None:
 def export_archive(destination: Path, profile: str) -> None:
     manifest = verify_manifest(require_formal=True)
     if profile == "arxiv":
-        paths = ["main.tex", "refs.bib"]
+        paths = ["main.tex", "reader-annotations.tex", "refs.bib"]
         paths.extend(
             item["path"]
             for item in manifest["public_export"]["artifacts"]
-            if str(item["path"]).startswith(("sections/", "figures/"))
+            if str(item["path"]).startswith(("frontmatter/", "sections/", "figures/"))
         )
         prefix = ""
     else:
