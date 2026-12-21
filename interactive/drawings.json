@@ -1,38 +1,57 @@
 {
   "fig:axis-recovery": {
-    "kind": "crop",
+    "kind": "svg",
     "number": 1,
     "clip": [
-      76,
+      125,
       74,
-      520,
+      470,
       216
     ],
     "alt": "Contractions of a diagonal tensor. A single coordinate produces rank one and identifies an axis.",
-    "file": "ame-1.png"
+    "file": "axis-recovery.svg",
+    "stylesheet": "drawings.css",
+    "symbols": {
+      "T(?==)": ["sec:rigidity", "T"],
+      "λj": ["sec:rigidity", "\\lambda_j"],
+      "e[123]j": ["sec:rigidity", "e_{ij}"]
+    }
   },
   "fig:operator-holonomy": {
-    "kind": "crop",
+    "kind": "svg",
     "number": 2,
     "clip": [
-      76,
+      131,
       467,
-      520,
+      467,
       651
     ],
     "alt": "Three transition maps along overlapping minimum supports return to the first site and define a holonomy.",
-    "file": "ame-2.png"
+    "file": "operator-holonomy.svg",
+    "stylesheet": "drawings.css",
+    "symbols": {
+      "M[ABC]\\(\\d,\\d\\)": ["sec:introduction", "M_A(i,j)"],
+      "P1": ["sec:atlas", "P_j"],
+      "F1": ["sec:dictionary", "F_i"]
+    }
   },
   "fig:defect-landscape": {
-    "kind": "crop",
+    "kind": "svg",
     "number": 3,
     "clip": [
-      76,
+      129,
       379,
-      520,
+      466,
       543
     ],
     "alt": "Schematic defect landscape showing the local radius, cleaning threshold and gap to product Cliffords outside the symmetry group.",
-    "file": "ame-3.png"
+    "file": "defect-landscape.svg",
+    "stylesheet": "drawings.css",
+    "symbols": {
+      "ε\\(U\\)": ["sec:quantitative", "\\varepsilon(U)"],
+      "D": ["sec:quantitative", "D"],
+      "q": ["paper-start", "q"],
+      "p(?=−)": ["sec:introduction", "p"]
+    }
   }
 }

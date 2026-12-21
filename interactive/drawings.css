@@ -1,0 +1,11 @@
+/* The printed TikZ diagrams use heavy strokes for the maps and wells,
+   dashed rules for thresholds and solid marks for entries and minima. */
+path[stroke-width=".79701"],path[stroke-width="1.19553"]{stroke:var(--blue)}
+path[stroke-dasharray]{stroke:var(--rust)}
+path[transform]:not([id],[stroke],[fill],[clip-rule]){fill:var(--blue)}
+
+/* Distinguish the two printed patterns of the overlapping supports.
+   Give the labels a paper-coloured edge where they cross a pattern. */
+g[id^="pattern_tile_"] path[stroke]{stroke:var(--rust)}
+g[id^="pattern_tile_"] path:not([stroke]){fill:var(--ochre)}
+svg:has(pattern) use[data-text]{paint-order:stroke;stroke:var(--paper);stroke-width:.09;stroke-linejoin:round}
