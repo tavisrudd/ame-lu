@@ -1,5 +1,5 @@
 {
-  "content_sha256": "45eb56e2c1b55d98a8ecdadb4204ece3ff8f0e5d61aa8f18e2f38a85f2993475",
+  "content_sha256": "b8c49588c93c823a2ea243fea0cf20084e7d2d3de3ab940ebe5db76897b30386",
   "excluded_path_count": 14,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -48,11 +48,11 @@
       "source_blob": "1abeef02b9973ac846c57d328edb2fe7a6f4d27e"
     },
     {
-      "bytes": 492,
+      "bytes": 414,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "a5702f494c519522525d373ac6f15b6927539bccf184b2ae07c34dcb705aa6bd",
+      "sha256": "45ff4eabce1513152964a3cf675e96ed017832f5e5bb2ce8b10d58cc7bb4e502",
       "source_blob": null
     },
     {
@@ -173,6 +173,15 @@
       "source_blob": "8566448cdd6fcecf760dc5ece182bfe3d9e8a76b"
     },
     {
+      "bytes": 3866,
+      "mode": "100644",
+      "path": "overview.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "67fde3f82bee984a84b5b721715f84beb8072ea2ea8d4a295f9771007af8824d",
+      "source_blob": "29726997c757951b079ff71fa2b608eb71b2e659"
+    },
+    {
       "bytes": 1755,
       "mode": "100644",
       "path": "reader-annotations.tex",
@@ -189,6 +198,15 @@
       "role": "manuscript-source",
       "sha256": "3ab041080673a16ff937f091a7eb98c42ca494e7c509addc62781c72704ff307",
       "source_blob": "a4884f8b5e69b8e74560d66a4db249c316d843fa"
+    },
+    {
+      "bytes": 1476,
+      "mode": "100644",
+      "path": "release-history.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f70fd066e6a42936ba40ca732f2c7a5c199ea1630d6d8aabb5cc2db05325f075",
+      "source_blob": "739e098ab999d583d0b6aa2730871d4c3c0b475e"
     },
     {
       "bytes": 24586,
@@ -423,6 +441,24 @@
       "role": "verification",
       "sha256": "463b2b3e9e674f69c5449ade4f0d3fc99a42c1a39ba9760fbb71ad7a78c881ce",
       "source_blob": "6679c845f646860504cb772692ae749626687eb3"
+    },
+    {
+      "bytes": 1818,
+      "mode": "100644",
+      "path": "terms/ame-state.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "64ea110f2db573d6cc7bf18484d1c3f532d7c8343453434aa85cf66d98713093",
+      "source_blob": "b4cf37612f1b45cf44f9ca40d618ca24e5368cd7"
+    },
+    {
+      "bytes": 11592,
+      "mode": "100644",
+      "path": "terms/ame-state.webp",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "c7be71cadf2ff04e8ada2aea3e5c31537353894eafe239f044b27c01e6796cf2",
+      "source_blob": "7335dbe3e636f87ffe04bc001ab0cdddacba0ae9"
     },
     {
       "bytes": 2537,

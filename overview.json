@@ -1,0 +1,59 @@
+{
+ "context": "Two stabilizer states can agree after a change of basis at each site even when no Clifford change of basis [relates them](source:ji). This paper proves that this never happens for stabilizer states that are [absolutely maximally entangled](term:ame-state) on an even number of sites, at least four. The conclusion also survives errors. If a change of basis at each site takes one such state within distance \\(1/4\\) of another, then an exact Clifford conversion exists nearby. That threshold is the same for every number of parties and every local dimension.",
+ "figure": {
+  "title": "How close is close enough?",
+  "text": "Turn the phase of one level of one qutrit and watch the distance \\(\\varepsilon\\) between the two states. Up to \\(1/4\\), the theorem guarantees an exact Clifford conversion and bounds the total correction."
+ },
+ "results": [
+  "thm:quantitative-rounding",
+  "thm:lu-lc-rigidity",
+  "cor:transversal-clifford",
+  "thm:path-barrier"
+ ],
+ "guides": [
+  {
+   "pdf": "visual_proof/guide.pdf",
+   "text": "Visual guide"
+  }
+ ],
+ "matters": [
+  "Gates that act site by site limit how errors spread, so they are central to fault-tolerant quantum computing. For the codes these states define, [every such gate is Clifford](result:cor:transversal-clifford). An imperfect gate is covered too. If it leaks little out of the code on average, it is [close to an exact Clifford gate](result:cor:uniform-encoder) on every input.",
+  "Two different exact gates cannot be joined quietly. Along any continuous path of site-by-site gates between them, a random input must at some point [leave the code with probability at least a quarter](result:thm:path-barrier). For long codes that probability is close to one. This holds even without stabilizers.",
+  "Later papers build on it. The [exact transversal gate groups](https://tavisrudd.github.io/math-papers-summary/paper/mds-css-transversal-groups/) of a family of quantum MDS codes are derived from this theorem, and its way of recovering local axes carries over to [CSS codes in prime dimension](https://tavisrudd.github.io/math-papers-summary/paper/css-local-equivalence/)."
+ ],
+ "related": [
+  {
+   "paper": "ame-verification",
+   "relation": "How to verify such a state when the number of sites that can be inspected is limited."
+  },
+  {
+   "paper": "limited-independence-leakage",
+   "relation": "The leakage barrier for a broader class of quantum codes."
+  }
+ ],
+ "sources": {
+  "ji": {
+   "url": "https://arxiv.org/abs/0709.1266",
+   "title": "The LU–LC Conjecture Is False",
+   "citation": "Z. Ji, J. Chen, Z. Wei and M. Ying, Quantum Information & Computation 10 (2010), 97–108",
+   "text": "Some stabilizer states are equivalent under local unitaries but not under local Clifford operations. For qubits the two notions agree up to 26 sites and differ at 27 (Claudet, 2026)."
+  }
+ },
+ "terms": {
+  "ame-state": {
+   "title": "Absolutely maximally entangled state",
+   "text": "A pure state of \\(2m\\) parties is absolutely maximally entangled when any \\(m\\) of them, looked at alone, are in a completely random state. Each half then determines the other half. These states are also called perfect tensors. Treating one party as the input turns such a state into a quantum code that is as good at correcting errors as its size allows.",
+   "pictures": [
+    {
+     "image": "terms/ame-state.webp",
+     "alt": "A three by three grid of coloured shapes in which every row and every column has each colour and each shape once",
+     "caption": "Four qutrits. The state is an equal superposition of nine terms, one for each cell. The four parties hold its row, its column, its colour and its shape. Any two of these determine the other two."
+    }
+   ],
+   "more": {
+    "text": "A review of these states",
+    "url": "https://doi.org/10.1088/1361-6633/ae672a"
+   }
+  }
+ }
+}
