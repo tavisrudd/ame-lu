@@ -1,8 +1,8 @@
 {
- "context": "Two stabilizer states can agree after a change of basis at each site even when no Clifford change of basis [relates them](source:ji). This paper proves that this never happens for stabilizer states that are [absolutely maximally entangled](term:ame-state) on an even number of sites, at least four. The conclusion also survives errors. If a change of basis at each site takes one such state within distance \\(1/4\\) of another, then an exact Clifford conversion exists nearby. That threshold is the same for every number of parties and every local dimension.",
+ "context": "Can two inequivalent stabilizer perfect tensors become arbitrarily close under independent changes of local basis? They cannot. Take two such [absolutely maximally entangled](term:ame-state) states on an even number of sites, at least four, with a prime-power local dimension. If a change of basis at each site brings one within distance \\(1/4\\) of the other, an exact Clifford conversion exists nearby. The threshold does not depend on the number of sites or on the dimension. For general stabilizer states, even perfect agreement [does not imply a Clifford conversion](source:ji).",
  "figure": {
   "title": "How close is close enough?",
-  "text": "Turn the phase of one level of one qutrit and watch the distance \\(\\varepsilon\\) between the two states. Up to \\(1/4\\), the theorem guarantees an exact Clifford conversion and bounds the total correction."
+  "text": "Turn the phase of one level of one qutrit and watch the distance \\(\\varepsilon\\) between the two states. Up to \\(1/4\\), the theorem guarantees an exact Clifford conversion and bounds the total correction. Then cross the threshold and see what changes."
  },
  "results": [
   "thm:quantitative-rounding",
@@ -17,11 +17,18 @@
   }
  ],
  "matters": [
-  "Gates that act site by site limit how errors spread, so they are central to fault-tolerant quantum computing. For the codes these states define, [every such gate is Clifford](result:cor:transversal-clifford). An imperfect gate is covered too. If it leaks little out of the code on average, it is [close to an exact Clifford gate](result:cor:uniform-encoder) on every input.",
-  "Two different exact gates cannot be joined quietly. Along any continuous path of site-by-site gates between them, a random input must at some point [leave the code with probability at least a quarter](result:thm:path-barrier). For long codes that probability is close to one. This holds even without stabilizers.",
-  "Later papers build on it. The [exact transversal gate groups](https://tavisrudd.github.io/math-papers-summary/paper/mds-css-transversal-groups/) of a family of quantum MDS codes are derived from this theorem, and its way of recovering local axes carries over to [CSS codes in prime dimension](https://tavisrudd.github.io/math-papers-summary/paper/css-local-equivalence/)."
+  "Gates that act site by site limit how errors spread, so they are central to fault-tolerant quantum computing. For the codes these states define, [every exact gate of this kind is Clifford](result:cor:transversal-clifford). An imperfect gate whose average leakage out of the code is at most \\(1/32\\) is [close to an exact Clifford gate](result:cor:uniform-encoder) on every input.",
+  "Two exact gates that differ by more than a global phase cannot be joined quietly. Along any continuous path of site-by-site gates between them, the average probability of leaving the code must [reach at least one quarter](result:thm:path-barrier), and for long codes it comes close to one. This holds even without stabilizers. This quarter is a probability. The \\(1/4\\) in the rigidity theorem is a distance between states."
  ],
  "related": [
+  {
+   "paper": "mds-css-transversal-groups",
+   "relation": "Uses this theorem to find the exact transversal gate groups of a family of quantum MDS codes."
+  },
+  {
+   "paper": "css-local-equivalence",
+   "relation": "Carries the recovery of local axes over to CSS codes in prime dimension."
+  },
   {
    "paper": "ame-verification",
    "relation": "How to verify such a state when the number of sites that can be inspected is limited."
@@ -47,7 +54,7 @@
     {
      "image": "terms/ame-state.webp",
      "alt": "A three by three grid of coloured shapes in which every row and every column has each colour and each shape once",
-     "caption": "Four qutrits. The state is an equal superposition of nine terms, one for each cell. The four parties hold its row, its column, its colour and its shape. Any two of these determine the other two."
+     "caption": "Four qutrits. Pick a colour and a shape. Exactly one cell has both. The same is true of any two of row, column, colour and shape. The state is an equal superposition of the nine cells, and each party holds one of these four labels."
     }
    ],
    "more": {

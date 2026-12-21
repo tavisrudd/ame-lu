@@ -1,5 +1,5 @@
 {
-  "content_sha256": "b8c49588c93c823a2ea243fea0cf20084e7d2d3de3ab940ebe5db76897b30386",
+  "content_sha256": "6f99d958a3da49eab1737f4c9247fd706f46336dc93ac23149ecb0fc9764a908",
   "excluded_path_count": 14,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "45ff4eabce1513152964a3cf675e96ed017832f5e5bb2ce8b10d58cc7bb4e502",
+      "sha256": "a03331d910db0ff3873f4ab674421951b344052e4c2b75bd379208a80b6f7b0f",
       "source_blob": null
     },
     {
@@ -128,13 +128,13 @@
       "source_blob": "e44b2414d51baf1ded5c8d763060068acdf550be"
     },
     {
-      "bytes": 2804,
+      "bytes": 2947,
       "mode": "100644",
       "path": "interactive/figure.css",
       "rewrites": [],
       "role": "support",
-      "sha256": "57ecfa7adbde4adba0d573a15afc7130cde741454f0063b7e524d23c17e2c7da",
-      "source_blob": "2d8a00be6b8681a10b607359cdaf19a363c571fa"
+      "sha256": "05a3d55c07ceb82968515db3decaf70c24db70cb82cb3ea140b1b2951551e632",
+      "source_blob": "1b481d16f4948d2d424af1281dbc1f6e63de7564"
     },
     {
       "bytes": 1188,
@@ -146,13 +146,13 @@
       "source_blob": "298893635a33127f7d2116cce8b9851af6ba4f30"
     },
     {
-      "bytes": 14310,
+      "bytes": 15404,
       "mode": "100644",
       "path": "interactive/figure.js",
       "rewrites": [],
       "role": "support",
-      "sha256": "033e01e04441027c074ac50905e01f8db9c197761aff8f797bba43e8ecb8a7ac",
-      "source_blob": "c1df6b70bc1781edfa18206adf53f0067fd20009"
+      "sha256": "efbda926618eb385eba74747a0c0a24b11d25e798f1820e47e8b88e61b5d5538",
+      "source_blob": "44fbcc8c558d2c90fe2eef3d95d586145f1c6bc4"
     },
     {
       "bytes": 4652,
@@ -173,13 +173,13 @@
       "source_blob": "8566448cdd6fcecf760dc5ece182bfe3d9e8a76b"
     },
     {
-      "bytes": 3866,
+      "bytes": 4017,
       "mode": "100644",
       "path": "overview.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "67fde3f82bee984a84b5b721715f84beb8072ea2ea8d4a295f9771007af8824d",
-      "source_blob": "29726997c757951b079ff71fa2b608eb71b2e659"
+      "sha256": "e16243c631a29155d3ef380b1f0015c11ae870b9ec7f34d52d59071b990df544",
+      "source_blob": "cd5855fdc533c32553a7d7da6074c5b5c43cb865"
     },
     {
       "bytes": 1755,
